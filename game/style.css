@@ -1,0 +1,15 @@
+/* Lumen Cartographer page shell: one centred canvas, night backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #0a0e24; }
+body {
+  display: grid; place-items: center; min-height: 100vh; overflow: hidden;
+  background: radial-gradient(1100px 700px at 38% 42%, #1b2350 0%, #0a0e24 62%, #060818 100%);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage { position: relative; }
+#game {
+  display: block; width: min(1280px, 100vw); height: auto;
+  border-radius: 14px; box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(240,199,120,.25);
+  cursor: pointer; touch-action: none;
+}
+#status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
